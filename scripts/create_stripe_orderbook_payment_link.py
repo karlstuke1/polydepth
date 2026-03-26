@@ -27,7 +27,7 @@ DEFAULT_ENV_FILE = (
 )
 DEFAULT_STACK = "orderbook-website"
 DEFAULT_KIND = "orderbook_api_access"
-DEFAULT_NAME = "Poorly Depth Order Book API Access"
+DEFAULT_NAME = "PolyDepth Order Book API Access"
 DEFAULT_AMOUNT = 9900
 DEFAULT_CURRENCY = "usd"
 DEFAULT_INTERVAL = "month"

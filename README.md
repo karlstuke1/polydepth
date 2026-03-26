@@ -1,4 +1,4 @@
-# Poorly Depth landing page
+# PolyDepth landing page
 
 Files included:
 - `index.html`
@@ -9,7 +9,7 @@ Files included:
 - `scripts/create_stripe_orderbook_payment_link.py`
 
 Notes:
-- The page uses a placeholder brand name: **Poorly Depth**.
+- The page uses a placeholder brand name: **PolyDepth**.
 - Main places to customize quickly: brand name, nav labels, hero copy, CTA labels, and footer copy in `index.html`.
 - The main visual system and layout live in `styles.css`.
 - The bundled Three.js animation and UI micro-interactions live in `app.js`.
